@@ -1,6 +1,4 @@
-[p]inventory
-
-***
+# [p]inventory
   **equip**  Equip an item so you may use it in fights
 
   **equipment**  View currently equipped items
@@ -16,17 +14,19 @@
   **stash**     Shows stash of user
 
   **transfer**  Transfers an item to other users.
-
-[p]store
-
 ***
+
+# [p]store
   **buy**  Buy an item for yourself
 
   **list** Lists all available items for purchase
 
-[p]fight
-
 ***
+
+
+# [p]fight
   **challenge**   Challenge a user to a duel they must accept, with optional wager.
 
   **leaderboard** Displays the win/loss leaderboard
+
+***
