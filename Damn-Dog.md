@@ -1,0 +1,1 @@
+Based on Damn-Dog, the Wikihow guessing game. [Play the original here.](http://damn.dog)
