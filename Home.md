@@ -7,3 +7,5 @@ Welcome to the Snake-Cogs wiki!
 **on_join** - Uses gTTS to announce when a user joins the channel, like Teamspeak or Ventrillo
 
 **talk-back** - Experimental speech recognition cog. 
+
+**network_tool** - Cog that updates a webpage with diagnostic info. Currently on a shaky first-release. 
