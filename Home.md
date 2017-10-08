@@ -9,3 +9,5 @@ Welcome to the Snake-Cogs wiki!
 **talk-back** - Experimental speech recognition cog. 
 
 **network_tool** - Cog that updates a webpage with diagnostic info. Currently on a shaky first-release. 
+
+**ip-helper** - Allows the admins to get the bot's machine's IP address. Very useful for development, especially on Raspberry Pi.
